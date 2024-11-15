@@ -1,1 +1,1 @@
-![System Overview Diagram](https://github.com/user-attachments/assets/8ad0e01c-ef90-466e-b608-ee7dd32f2bd9)
+![System Overview Diagram](https://github.com/user-attachments/assets/e94da8b0-6c6e-4c90-9e7f-58c812def957)
