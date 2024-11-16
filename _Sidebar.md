@@ -5,9 +5,9 @@
 
 ### 1. Technical Diagrams  
 
+- [Database Schema](../wiki/Database-Schema)
 - [System Overview Diagram](../wiki/System-Overview-Diagram)
 - [Tech Stack Diagram](../wiki/Tech-Stack-Diagram)
-- [Database Schema](../wiki/Database-Schema)
 
 ### 2. Workflow Diagrams  
 
