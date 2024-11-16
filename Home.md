@@ -1,13 +1,19 @@
-## Welcome to the BookRider wiki!
+# Welcome to the BookRider wiki!
 
-### Diagrams
-- [Book order with steps](../wiki/Book-order-with-steps)
-- [Driver account verification](../wiki/Driver-account-verification)
-- [Librarian account first log in](../wiki/Librarian-account-first-log-in)
-- [Library admin account verification](../wiki/Library-admin-account-verification)
+## Diagrams
+
+### 1. Technical Diagrams  
+These diagrams focus on the technical elements of the system.
+
 - [System Overview Diagram](../wiki/System-Overview-Diagram)
 - [Tech Stack Diagram](../wiki/Tech-Stack-Diagram)
-- [User account verification](../wiki/User-account-verification)
+- [Database Schema](../wiki/Database-Schema)
 
-### Documentation
-- [Work Breakdown Structure (WBS)](../wiki/Work-Breakdown-Structure-(WBS))
+### 2. Workflow Diagrams  
+These diagrams describe the sequence of actions.
+
+- [Book Order with Steps](../wiki/Book-order-with-steps)
+- [Driver Account Verification](../wiki/Driver-account-verification)
+- [Librarian Account First Log In](../wiki/Librarian-account-first-log-in)
+- [Library Admin Account Verification](../wiki/Library-admin-account-verification)
+- [User Account Verification](../wiki/User-account-verification)
