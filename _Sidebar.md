@@ -1,6 +1,10 @@
 # Home
 - [Home](../wiki/Home)
 
+## Documentation
+- [Software Requirements Specification (SRS)](../wiki/Software-Requirements-Specification-(SRS))
+- [Work Breakdown Structure (WBS)](../wiki/Work-Breakdown-Structure-(WBS))
+
 ## Diagrams
 
 ### 1. Technical Diagrams  
