@@ -1,6 +1,7 @@
 # Welcome to the BookRider wiki!
 
 ## Documentation
+- [Project Timeline](../wiki/Project-Timeline)
 - [Software Requirements Specification (SRS)](../wiki/Software-Requirements-Specification-(SRS))
 - [Work Breakdown Structure (WBS)](../wiki/Work-Breakdown-Structure-(WBS))
 
