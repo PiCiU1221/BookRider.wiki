@@ -1,1 +1,1 @@
-![Database schema](https://github.com/user-attachments/assets/6fd1f50c-46e9-4577-a6cb-52e9f41c62b7)
+![Database schema](https://github.com/user-attachments/assets/7590e9e3-7263-4107-a977-5c8d32dddf6f)
