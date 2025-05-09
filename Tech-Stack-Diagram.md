@@ -1,1 +1,1 @@
-![Tech Stack Diagram](https://github.com/user-attachments/assets/22878865-ce54-41b1-a970-76866fd0e4d1)
+![Tech Stack Diagram](https://github.com/user-attachments/assets/8011e357-1777-4443-a50e-e791de05dad8)
