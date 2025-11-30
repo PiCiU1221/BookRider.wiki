@@ -1,5 +1,8 @@
 # Welcome to the BookRider wiki!
 
+## Project Poster
+- [Project Poster](../wiki/Project-Poster)
+
 ## Documentation
 - [Delphi method document](../wiki/Delphi-method-document)
 - [Project Timeline](../wiki/Project-Timeline)
